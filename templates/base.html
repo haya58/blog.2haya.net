@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="robots" content="index, follow">
-        <meta content="www.h4y4bus4.com" property="og:site_name" />
+        <meta content="{{ config.title }}" property="og:site_name" />
         <!-- メタタグの設定 -->
         <!-- page.title が空の場合、とりあえず config.title をいれておく -->
         <meta content="{% if page.title %}{{ page.title }}{% else %}{{ config.title }}{% endif %}" property="og:title" />
