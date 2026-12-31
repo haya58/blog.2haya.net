@@ -124,11 +124,11 @@ JP も好きなのですが、ホロライブEN の楽曲が開拓できたの�
 #### 稀羽すうさんの話
 稀羽すうさんは一言でいうと、透明感とチルさを併せ持つ歌声の癒やし系VSinger…というとすごく雑な説明になってしまうのですが、本当に追いかけていて楽しい人、これに尽きます。
 
-彼女の変な(褒めてる) 配信はたくさんあるんですが、最近のやつから一本拾ってみる。急須って何？すごいよね。。いい感じにお酒に狂っているのも好きポイントです。
+彼女の変な(褒めてる) 配信はたくさんあるんですが、一本拾ってみる。ワニ肉って何？すごいよね。。いい感じにお酒に狂っているのも好きポイントです。
 
 とにかく歌も最高だしお話も愉快、サイコーに"おもしれー女" なので、ぜひ気になった方はちょっとでも覗いてみてほしい……。（こんなところで言うな2）
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/5K6p_Bo5A3I?si=RZtNvrn66AeLxaiv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/UoW5LsMoCU8?si=881poXDvtSL1eBuz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 とっつきやすいカバー曲も貼っておくので、よければこちらからも……
 <iframe width="560" height="315" src="https://www.youtube.com/embed/F8uZugZ3X1c?si=BNwOmwLknvfCXqs3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
